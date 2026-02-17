@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HTML 5 Boilerplate</title>
+    <link rel="stylesheet" href="https://unpkg.com/open-props"/>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://cdn.jsdelivr.net/gh/starfederation/datastar@1.0.0-RC.7/bundles/datastar.js"></script>
+  </head>
+  <body>
+	  <h1>Hello from Static HTML</h1>
+	  <p>The quick brown fox jumps over the lazy dog.</p>
+
+	  <h2>Celcius to Fahrenheit</h2>
+	  <div>
+		  <input type="number" style="width: var(--size-10); font-size: var(--font-size-2);" data-bind:degc> °C = 
+		  <span data-text="$degc*9/5+32"></span> °F
+	  </div>
+  </body>
+</html>
